@@ -1,0 +1,35 @@
+.btnlogin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+}
+.btnlogin button {
+    padding: 5px 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0,0);
+    color: white;
+    border: none;
+    background-color: #007bff;
+    cursor: pointer;
+}
+.btnlogin button :hover {
+    
+    
+
+}
+
+.formLogin {
+    margin-top: 5px;
+}
+.loginForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.loginForm {
+    margin-top: 5px;
+
+}

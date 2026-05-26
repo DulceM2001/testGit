@@ -1,0 +1,88 @@
+/* color al h1 span*/
+h1 span{
+    color: red;
+}
+h1{
+    text-align: center;
+}
+
+.navbar ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.navbar a:hover{
+    background-color: #0466c8;
+    color: #ffffff;
+    padding: 20px;
+}
+
+
+
+.Title span {
+    color: rgb(124, 27, 27);
+}
+.navbar li {
+    display: inline-flex;
+    margin-right: 50px;
+}
+.navbar li a{
+    text-decoration: none;
+    color: #404040;
+    }
+.navbar {
+    border-top: 1px solid #404040;
+}
+.rojo {
+    background-color: red;
+    color: white;
+    padding: 25px;
+    margin: 20px 0;
+    width: 700px;
+}
+.azul {
+    background-color: blue;
+    color: white;
+    padding: 25px;
+    margin: 20px 0;
+    width: 700px;
+}
+.hero {
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    background: linear-gradient(to left, rgba(17, 106, 183, 0.5), rgba(99, 74, 174, 0.5)), url(../img/principal.jpg);
+    background-attachment: fixed;
+    box-shadow: 25px 25px 10px rgba(0, 0, 0, 0.5);
+    margin-top: 100px;
+}
+.categories {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.categories-items a:hover {
+    background-color: blue;
+    color: wheat;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-size: 30px;
+}
+ 
+.title-items {
+    text-align: center;
+     margin-top: 50px;
+}
+ 
+.about-us {
+    padding: 100px 0px ;
+    background-image: linear-gradient(to right, transparent 50%, #0466c8 51%, #0466c8 100%) url(../img/nosotros.jpg) ;
+    background-size: 100% 1200px;
+    background-position: center left;
+}
