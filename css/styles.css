@@ -86,3 +86,8 @@ h1{
     background-size: 100% 1200px;
     background-position: center left;
 }
+.about-us button:hover {
+    background-color: red;
+    color: #ffffff;
+
+}
