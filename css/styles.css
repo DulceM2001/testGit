@@ -87,7 +87,7 @@ h1{
     background-position: center left;
 }
 .about-us button:hover {
-    background-color: red;
+    background-color:green;
     color: #ffffff;
 
 }
